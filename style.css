@@ -1,0 +1,109 @@
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(135deg,#fce7f3,#fff);
+transition:.3s;
+}
+
+.landing{
+text-align:center;
+padding-top:120px;
+}
+
+h1{font-size:40px}
+
+.btn,.btn-admin{
+display:inline-block;
+padding:12px 20px;
+margin:10px;
+border-radius:10px;
+text-decoration:none;
+color:white;
+}
+
+.btn{background:#ec4899}
+.btn-admin{background:#111}
+
+.card{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+a{color:#ec4899;text-decoration:none;font-weight:bold}
+
+button{
+padding:10px;
+border:none;
+border-radius:10px;
+background:#ec4899;
+color:white;
+cursor:pointer;
+}
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.rating{
+    font-size:14px;
+    margin-top:8px;
+}
+
+.book-card img{
+    height:140px;
+    object-fit:contain;
+}
+
+form input{
+    width:100%;
+    margin-bottom:10px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+form button{
+    margin-top:5px;
+}
+
+
+.table-modern{
+    border-radius:12px;
+    overflow:hidden;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    .form-box, .box{
+        padding:15px;
+    }
+}
+
+/* ===== FORM VERTIKAL MODERN ===== */
+.form-vertical{
+    max-width:500px;
+}
+
+.form-vertical input{
+    width:100%;
+    display:block;
+    padding:10px;
+    margin-bottom:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.form-vertical button{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+}
+
+/* tombol warna sama seperti admin */
+.tambah{
+    background:#10b981;
+}
